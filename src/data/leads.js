@@ -1,0 +1,28 @@
+export const leads = [
+  {
+    prospectName: "John Doe",
+    phone: "+1234567890",
+    scriptType: "real_estate_internal_call",
+    connection: "NOT CALLED",
+    aiSummary: "-",
+    interested: "-",
+    interestLevel: "-",
+    leadType: "-",
+    nextAction: "-",
+    transcript: "-",
+    createdAt: "2026-06-19",
+  },
+  {
+    prospectName: "Jane Smith",
+    phone: "+1987654321",
+    scriptType: "real_estate_internal_call",
+    connection: "CONNECTED",
+    aiSummary: "Prospect is interested in AI calling solutions for real estate.",
+    interested: "Yes",
+    interestLevel: "High",
+    leadType: "Hot Lead",
+    nextAction: "Follow up tomorrow",
+    transcript: "Customer asked for pricing and demo.",
+    createdAt: "2026-06-19",
+  },
+];
